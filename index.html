@@ -213,12 +213,12 @@ body{font-size:18px;line-height:1.8}
  .footer{font-size:10px}
 }
 
-/* Researcher portrait in the homepage hero */
-.art-core.portrait-core{width:min(72%,330px);aspect-ratio:.82;border-radius:48% 48% 7% 7%;overflow:hidden;background:#0a3444;border:1px solid #8fe6d655;box-shadow:0 22px 65px #00151d80,0 0 55px #57d6c31c;position:relative}
-.portrait-core img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(.94);transition:transform .7s ease}
-.portrait-core:hover img{transform:scale(1.045)}
-.art-core.portrait-core:after{content:"";position:absolute;inset:0;border:1px solid #b7f4e533;border-radius:inherit;pointer-events:none}
-@media(max-width:680px){.art-core.portrait-core{width:245px;aspect-ratio:.82}}
+/* Researcher portrait beside the biography in the About section */
+.about-portrait{width:min(100%,290px);aspect-ratio:4/5;overflow:hidden;border:1px solid #c8dcd2;background:#dce9e1;box-shadow:0 18px 45px #173f3518}
+.about-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:transform .7s ease}
+.about-portrait:hover img{transform:scale(1.035)}
+.about-mark{font-size:76px;margin-top:24px}
+@media(max-width:680px){.about-portrait{width:min(100%,250px)}.about-mark{font-size:66px;margin-top:18px}}
 
 </style>
 </head>
@@ -245,8 +245,17 @@ body{font-size:18px;line-height:1.8}
   </div>
   <div class="hero-art" aria-label="Abstract scientific illustration of marine diazotroph cells">
    <div class="art-glow"></div><div class="art-ring"><i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i></div>
-   <div class="art-core portrait-core">
-    <img src="assets/SandraKam.jpeg" alt="Portrait of Sandra Marion Kam Tsemo, from the Leibniz Centre for Tropical Marine Research (ZMT)" loading="eager" fetchpriority="high">
+   <div class="art-core">
+    <svg viewBox="0 0 300 300" fill="none" aria-hidden="true">
+     <circle cx="150" cy="150" r="103" stroke="#9de9d5" stroke-width="1.2" opacity=".55"/>
+     <circle cx="150" cy="150" r="76" stroke="#9de9d5" stroke-width="1" stroke-dasharray="4 7" opacity=".65"/>
+     <ellipse cx="150" cy="150" rx="43" ry="64" stroke="#67e0cc" stroke-width="2"/>
+     <ellipse cx="150" cy="150" rx="64" ry="43" stroke="#67e0cc" stroke-width="2" transform="rotate(-35 150 150)"/>
+     <circle cx="150" cy="150" r="19" fill="#67e0cc" fill-opacity=".2" stroke="#a8eee0" stroke-width="1.5"/>
+     <circle cx="150" cy="150" r="7" fill="#f2a477"/>
+     <circle cx="105" cy="104" r="6" fill="#67e0cc"/><circle cx="204" cy="119" r="5" fill="#f2a477"/>
+     <circle cx="121" cy="211" r="4" fill="#a8eee0"/><circle cx="193" cy="190" r="6" fill="#67e0cc"/>
+    </svg>
    </div>
    <span class="art-label one">Cellular energetics</span><span class="art-label two">Resource strategies</span><span class="art-label three">Niche dynamics</span>
    <span class="art-caption">CONCEPTUAL SCIENTIFIC MOTIF · NOT TO SCALE</span>
@@ -257,7 +266,7 @@ body{font-size:18px;line-height:1.8}
  <div class="wrap">
   <div class="section-top reveal"><div><div class="mono section-kicker">01 / THE RESEARCHER</div><h2 class="section-heading">Connecting cell biology<br>to <em>ocean ecology.</em></h2></div><p class="section-intro">I use quantitative and mechanistic approaches to understand how marine microorganisms acquire resources, manage energetic constraints and occupy distinct ecological niches.</p></div>
   <div class="about-grid">
-   <aside class="about-aside reveal"><div class="big-mark">N₂</div><div class="aside-rule"></div><p class="aside-caption">Biological nitrogen fixation makes atmospheric nitrogen available to marine ecosystems.</p></aside>
+   <aside class="about-aside reveal"><div class="about-portrait"><img src="assets/SandraKam.jpeg" alt="Portrait of Sandra Marion Kam Tsemo" loading="lazy"></div><div class="big-mark about-mark">N₂</div><div class="aside-rule"></div><p class="aside-caption">Biological nitrogen fixation makes atmospheric nitrogen available to marine ecosystems.</p></aside>
    <div class="about-copy reveal delay-1">
     <p>My research focuses on <strong>biological nitrogen fixation in the ocean</strong>, particularly the contrasting strategies of the filamentous cyanobacterium <em>Trichodesmium</em> and the small nitrogen-fixing symbiont UCYN-A1 associated with a haptophyte host.</p>
     <p>Using mechanistic, size-based models, I investigate how cellular costs and the availability of phosphorus, iron and light influence growth and competitive performance. I am especially interested in how access to alternative phosphorus sources, including phosphonates, can change the balance between small and large diazotrophs.</p>
