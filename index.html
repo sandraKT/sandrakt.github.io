@@ -346,6 +346,16 @@ body{font-size:19px;line-height:1.85}
 @media(max-width:900px){.publication-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.publication-card{padding:27px 24px}.publication-card h3{font-size:27px}.publication-summary{font-size:16px}}
 @media(max-width:640px){.publication-list{grid-template-columns:1fr;gap:16px}.publication-card{padding:25px 22px}.publication-card h3{font-size:26px}.publication-summary{font-size:15px}.publication-meta{align-items:flex-start;flex-direction:column}.publication-footer{font-size:9px}}
 
+
+/* Compact publication cards for a clearer three-column layout */
+.publication-card{padding:25px 22px}
+.publication-status,.publication-type{font-size:9px;letter-spacing:.07em}
+.publication-card h3{font-size:clamp(21px,2vw,25px);line-height:1.22;margin:18px 0 10px}
+.publication-authors{font-size:13px;margin-bottom:12px}
+.publication-summary{font-size:14px;line-height:1.65;margin-bottom:18px}
+.publication-footer{font-size:9px;letter-spacing:.06em;padding-top:13px}
+@media(max-width:900px){.publication-card{padding:23px 20px}.publication-card h3{font-size:23px}.publication-summary{font-size:14px}}
+@media(max-width:640px){.publication-card{padding:23px 20px}.publication-card h3{font-size:24px}.publication-summary{font-size:14px}}
 </style>
 </head>
 <body>
@@ -457,21 +467,21 @@ body{font-size:19px;line-height:1.85}
     <div class="publication-meta"><span class="publication-status"><span class="status-dot"></span> MANUSCRIPT IN PREPARATION</span><span class="publication-type">RESEARCH ARTICLE</span></div>
     <h3>Phosphonate use reverses the small-cell advantage in marine N₂-fixing cyanobacteria</h3>
     <p class="publication-authors">Sandra Marion Kam Tsemo and co-authors</p>
-    <p class="publication-summary">A mechanistic, size-based modelling study exploring how cellular energetics and the use of inorganic phosphorus and phosphonates shape the competitive strategies and ecological niches of marine diazotrophs, including <em>Trichodesmium</em> and UCYN-A1.</p>
+    <p class="publication-summary">How cell size, cellular costs and phosphorus sources shape competition between <em>Trichodesmium</em> and UCYN-A1.</p>
     <div class="publication-footer"><span>STATUS: IN PREPARATION</span><span>NO JOURNAL OR DOI ASSIGNED</span></div>
    </article>
    <article class="publication-card reveal">
     <div class="publication-meta"><span class="publication-status"><span class="status-dot"></span> RESEARCH IN PROGRESS</span><span class="publication-type">TEMPERATURE-DEPENDENT MODELLING</span></div>
     <h3>Temperature-dependent modelling of cellular processes in marine diazotrophs</h3>
     <p class="publication-authors">Sandra Marion Kam Tsemo and co-authors</p>
-    <p class="publication-summary">An extension of a mechanistic, cell-based framework to investigate how temperature influences key physiological rates, cellular energy budgets and growth in marine nitrogen-fixing microorganisms. The work examines temperature dependencies in the processes underlying diazotrophy and compares alternative approaches for incorporating temperature into the model.</p>
+    <p class="publication-summary">Exploring how temperature affects cellular processes, energy budgets and growth in marine diazotrophs.</p>
     <div class="publication-footer"><span>STATUS: RESEARCH IN PROGRESS</span><span>TITLE PROVISIONAL · NO DOI</span></div>
    </article>
    <article class="publication-card reveal">
     <div class="publication-meta"><span class="publication-status"><span class="status-dot"></span> PLANNED / UPCOMING</span><span class="publication-type">SEASONAL & GLOBAL OCEAN MODELLING</span></div>
     <h3>Dynamic modelling of marine diazotrophs across seasonal and global ocean variability</h3>
     <p class="publication-authors">Sandra Marion Kam Tsemo and potential collaborators</p>
-    <p class="publication-summary">A planned extension from cellular mechanisms and ecological interactions to the changing ocean environment. The study will explore how seasonal and spatial variability in temperature, light, mixed-layer depth, phosphorus and iron availability may shape diazotroph growth, competition, distribution and nitrogen fixation, using global ocean datasets to inform and evaluate dynamic model simulations.</p>
+    <p class="publication-summary">Using global ocean data to explore how seasonal and environmental changes shape diazotroph growth and distribution.</p>
     <div class="publication-footer"><span>STATUS: PLANNED</span><span>CONCEPTUAL DIRECTION · TITLE PROVISIONAL</span></div>
    </article>
   </div>
