@@ -306,6 +306,28 @@ body{font-size:19px;line-height:1.85}
  .art-label,.art-caption{font-size:10px}
 }
 
+
+/* Distinct, softly tinted backgrounds for the researcher and modelling sections */
+.about{
+ background:
+  radial-gradient(ellipse at 8% 18%,rgba(112,177,157,.13),transparent 38%),
+  linear-gradient(135deg,#e6f0e9 0%,#dceae4 100%);
+}
+.about .about-portrait{border-color:#b8cec2;box-shadow:0 20px 48px rgba(27,65,54,.15)}
+.about .chip{background:rgba(255,255,255,.62);border-color:#c4d8ce}
+.approach{
+ background:
+  radial-gradient(ellipse at 92% 12%,rgba(92,151,174,.14),transparent 36%),
+  linear-gradient(135deg,#e8f0f3 0%,#dce8ed 100%);
+}
+.approach .steps{border-color:#c4d4d9}
+.approach .step{border-color:#c4d4d9}
+.approach .model-visual{background:#dce9e9;border-color:#c3d6d5}
+@media(max-width:680px){
+ .about{background:linear-gradient(160deg,#e6f0e9,#dceae4)}
+ .approach{background:linear-gradient(160deg,#e8f0f3,#dce8ed)}
+}
+
 </style>
 </head>
 <body>
@@ -327,7 +349,7 @@ body{font-size:19px;line-height:1.85}
    <h1>Diazotrophs.<br>Big questions.<br><em>Ocean nitrogen.</em></h1>
    <p class="hero-lead">I am <strong>Sandra Marion Kam Tsemo</strong>, a PhD Candidate exploring how cell size, nutrient acquisition and cellular energetics shape the ecology of marine nitrogen-fixing microorganisms.</p>
    <div class="hero-actions"><a class="btn btn-primary" href="#research">Explore my research <span>↘</span></a><a class="btn btn-outline" href="#about">Meet the researcher <span>↗</span></a></div>
-   <div class="hero-meta"><span>Marine Science</span><span>Marine nitrogen fixation</span><span>Mathematical modelling</span></div>
+   <div class="hero-meta"><span>Marine Science</span><span>Marine nitrogen fixation</span></div>
   </div>
   <div class="hero-art" aria-label="Abstract scientific illustration of marine diazotroph cells">
    <div class="art-glow"></div><div class="art-ring"><i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i></div>
